@@ -6,7 +6,8 @@ Build a ConvNeXt model which takes images of paintings and classifies them by ar
 ## Where to Start
 1. Read the hook document and articles in the "Supplemental Material" folder.
 2. Read the rubric.
-3. Open the first script and get started. 
+3. Retrieve the raw data from this repo and upload it to your project repo.
+4. Download the first notebook and get started. 
 
 ## Software and Platform
 Softwares used: Google Collab and Python 3.13.15
