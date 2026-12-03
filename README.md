@@ -4,10 +4,10 @@
 Build a ConvNeXt model which takes images of paintings and classifies them by art movement.
 
 ## Where to Start
-1. Read the hook document and articles in the "Supplemental Material" folder.
+1. Read the hook document and articles in the `Supplemental Material` folder.
 2. Read the rubric.
 3. Retrieve the raw data from this repo and upload it to your project repo.
-4. Download the first notebook and get started. 
+4. Open the first notebook and get started. 
 
 ## Software and Platform
 Softwares used: Google Collab and Python 3.13.15
