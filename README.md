@@ -11,6 +11,8 @@ Add-ons: pandas 2.2.3, numpy 2.1.3, matplotlib.pyplot 3.10.0, seaborn 0.13.2, sc
 Platform: Windows
 
 ## Reproduction Steps
+### What You'll Be Doing
+You will clean and explore painting data, assign a single art movement label per painting, filter out missing or rare movements, and download/verify images. Next, you will train a pretrained ConvNeXt model in two stages (first the classification head with a frozen backbone, then full fine-tuning with a learning-rate schedule and class-weighted loss), and optionally run cross-validation before training a final model and evaluating it on the held-out test set with accuracy, F1, confusion matrices, predictions, and Grad-CAM visualizations. More detailed instructions can be found in the `Instructions for Reproduction` portion of the README for the following repo: https://github.com/oliviapang/DS4002_Project_3
 ### Getting Started
 1. Read the hook document and articles in the `Supplemental Material` folder.
 2. Read the rubric.
@@ -19,7 +21,7 @@ Platform: Windows
 ### In the Notebooks
 1. Complete TO DO items where instructued. Run code to get results.
 2. If desired, change optional edit information to refine model performance.
-3. You can compare your results to previous work found here: https://github.com/oliviapang/DS4002_Project_3
+3. You can compare your results to previous work found in the repo linked above.
 
 ## Documentation Map
 
