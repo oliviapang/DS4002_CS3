@@ -16,11 +16,13 @@ Platform: Windows
 2. Read the rubric.
 3. Retrieve the raw data from this repo and upload it to your project repo.
 4. Open the first notebook and get started.
-### In the Notebook
-1. Enter information where you see an EDIT HERE comment.
-2. Complete TO DO items when instructed.
-3. If desired, change optional edit information to refine model performance. 
+### In the Notebooks
+1. Complete TO DO items where instructued. Run code to get results.
+2. If desired, change optional edit information to refine model performance.
+3. You can compare your results to previous work found here: https://github.com/oliviapang/DS4002_Project_3
 
 ## Documentation Map
 
 ## References
+[1] MoMA. "Identifying art through machine learning." https://www.moma.org/calendar/exhibitions/history/identifying-art.   
+[2] A. Arias-Rosales, A.K. Wheelock, J.K. Moritz, P.R. LeDuc, and J. Cagan,  "Rembrandt through the eyes of the machine: Toward explainable Human–AI collaboration in painting attribution", *Proc. Natl. Acad. Sci. U.S.A.*, 123 (45) e2626989123, https://doi.org/10.1073/pnas.2626989123
