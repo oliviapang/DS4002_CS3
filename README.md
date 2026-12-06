@@ -24,7 +24,41 @@ You will clean and explore painting data, assign a single art movement label per
 3. You can compare your results to previous work found in the repo linked above.
 
 ## Documentation Map
+```mermaid
+graph TD
+    %% Repository Root
+    Repo[Repository]
 
+    %% Top Level Folders & Files
+    Repo --> Data[Data]
+    Repo --> Scripts[Scripts]
+    Repo --> Supplemental[Supplemental Material]
+    Repo --> README_ROOT[README.md]
+    Repo --> Hook[Hook.pdf]
+    Repo --> Rubric[Rubric.pdf]
+
+    %% Data Directory Chain
+    Data --> D1[README.md]
+    D1 --> D2[aic_paintings_movements_links.csv]
+
+    %% Scripts Directory Chain
+    Scripts --> S1[1_Cleaning_EDA_Script.ipynb]
+    S1 --> S2[2_Build_and_Test_Model.ipynb]
+
+    %% Supplemental Material Directory Chain
+    Supplemental --> M1[A_comprehensive_review_of_convNeXt_architecture.pdf]
+    M1 --> M2[Identifying_art_through_machine_learning_MoMA.pdf]
+    M2 --> M3[rembrandt-through-the-eyes-of-the-machine.pdf]
+
+    %% Color Styling
+    classDef purple fill:#E1D5E7,stroke:#9673A6,stroke-width:1.5px,color:#000;
+    classDef blue fill:#DAE8FC,stroke:#6C8EBF,stroke-width:1.5px,color:#000;
+    classDef green fill:#D5E8D4,stroke:#82B366,stroke-width:1.5px,color:#000;
+
+    class Repo purple;
+    class Data,Scripts,Supplemental,README_ROOT,Hook,Rubric blue;
+    class D1,D2,S1,S2,M1,M2,M3 green;
+```
 ## References
 [1] MoMA. "Identifying art through machine learning." https://www.moma.org/calendar/exhibitions/history/identifying-art.   
 [2] A. Arias-Rosales, A.K. Wheelock, J.K. Moritz, P.R. LeDuc, and J. Cagan,  "Rembrandt through the eyes of the machine: Toward explainable Human–AI collaboration in painting attribution", *Proc. Natl. Acad. Sci. U.S.A.*, vol. 123, no. 45, Oct. 2026, https://doi.org/10.1073/pnas.2626989123  
