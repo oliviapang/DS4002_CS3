@@ -25,4 +25,5 @@ Platform: Windows
 
 ## References
 [1] MoMA. "Identifying art through machine learning." https://www.moma.org/calendar/exhibitions/history/identifying-art.   
-[2] A. Arias-Rosales, A.K. Wheelock, J.K. Moritz, P.R. LeDuc, and J. Cagan,  "Rembrandt through the eyes of the machine: Toward explainable Human–AI collaboration in painting attribution", *Proc. Natl. Acad. Sci. U.S.A.*, 123 (45) e2626989123, https://doi.org/10.1073/pnas.2626989123
+[2] A. Arias-Rosales, A.K. Wheelock, J.K. Moritz, P.R. LeDuc, and J. Cagan,  "Rembrandt through the eyes of the machine: Toward explainable Human–AI collaboration in painting attribution", *Proc. Natl. Acad. Sci. U.S.A.*, vol. 123, no. 45, Oct. 2026, https://doi.org/10.1073/pnas.2626989123  
+[3] W. Ilham and A. Ahmad, "A Comprehensive Review of ConvNeXt Architecture in Image Classification Performance, Applications, and Prospects", *International Journal of Advanced Computing and Informatics*, vol. 2, no. 6, Feb. 2026, https://doi.org/10.71129/ijaci.v2i2.pp108-114
